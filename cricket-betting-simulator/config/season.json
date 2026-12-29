@@ -1,0 +1,26 @@
+{
+  "league": "Sample Premier T20",
+  "seed": 2026,
+  "seasons": 1000,
+  "rounds": 3,
+  "warmup_rounds": 1,
+  "teams": {
+    "Harbour Hawks": 1620,
+    "Desert Falcons": 1580,
+    "River Kings": 1540,
+    "Hill Rangers": 1510,
+    "City Strikers": 1490,
+    "Coast Comets": 1460,
+    "Valley Lions": 1420,
+    "Island Royals": 1380
+  },
+  "bookmaker": {"margin": 0.05, "error": 0.1},
+  "bankroll": 1000,
+  "strategies": [
+    {"name": "Always the favourite", "pick": "favourite", "stake": "flat", "amount": 20},
+    {"name": "Always the underdog", "pick": "underdog", "stake": "flat", "amount": 20},
+    {"name": "Double after a loss", "pick": "favourite", "stake": "double", "amount": 20},
+    {"name": "Model value, flat stake", "pick": "value", "edge": 0.05, "stake": "flat", "amount": 20},
+    {"name": "Model value, quarter Kelly", "pick": "value", "edge": 0.05, "stake": "kelly", "fraction": 0.25}
+  ]
+}

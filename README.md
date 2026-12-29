@@ -5,4 +5,5 @@ real problem and shipping something that works in their environment.
 
 | Project | What it does |
 | --- | --- |
+| [cricket-betting-simulator](cricket-betting-simulator/) | Tests betting strategies on made-up cricket matches with play money, and reports how each one would have done |
 | [customer-data-onboarding](customer-data-onboarding/) | Cleans a customer's messy CSV export, loads it into a database, and reports every row that needs fixing |
