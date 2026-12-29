@@ -1,0 +1,11 @@
+Acct No.,Client Name,E-mail,Joined,Monthly Spend (USD),Notes
+A-001,  Northwind   Traders ,Orders@Northwind.example,2025-01-15,"$1,250.00",VIP
+A-002,Blue Yonder Cafe,hello@blueyonder.example,03/02/2025,89.5,
+A-003,Fabrikam Ltd,accounts@fabrikam.example,7 Mar 2025,$430,
+A-004,Contoso Books,contoso-at-example,2025-04-01,120.00,typo in email
+A-005,Litware,info@litware.example,2025-13-40,75.00,bad date
+A-002,Blue Yonder Cafe,hello@blueyonder.example,03/02/2025,89.5,duplicate
+,Tailspin Toys,sales@tailspin.example,2025-05-20,310.00,missing id
+A-008,Wingtip Toys,team@wingtip.example,2025-06-11,n/a,spend unknown
+A-009,Proseware,,31/02/2025,-20,several problems
+A-010,Adventure Works,ops@adventure.example,28/06/2025,"2,040.75",

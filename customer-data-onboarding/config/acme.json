@@ -1,0 +1,11 @@
+{
+  "customer": "Acme Retail (fictional)",
+  "date_formats": ["%Y-%m-%d", "%d/%m/%Y", "%d %b %Y"],
+  "columns": {
+    "account_id": "Acct No.",
+    "name": "Client Name",
+    "email": "E-mail",
+    "signup_date": "Joined",
+    "monthly_spend": "Monthly Spend (USD)"
+  }
+}
