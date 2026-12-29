@@ -1,0 +1,12 @@
+[
+  {"question": "How long does express delivery take?", "source": "shipping.md > Delivery times"},
+  {"question": "Is delivery free on big orders?", "source": "shipping.md > Delivery cost"},
+  {"question": "Do you ship to Canada?", "source": "shipping.md > Countries we ship to"},
+  {"question": "How many days do I have to return a bike?", "source": "returns.md > Return window"},
+  {"question": "Can I return a helmet?", "source": "returns.md > Items we cannot take back"},
+  {"question": "When will I get my refund?", "source": "returns.md > Refunds"},
+  {"question": "How long is the battery covered?", "source": "warranty.md > What the warranty covers"},
+  {"question": "Are worn brake pads covered?", "source": "warranty.md > What the warranty does not cover"},
+  {"question": "Do you offer student discounts?", "source": null},
+  {"question": "What are your opening hours on Sunday?", "source": null}
+]
